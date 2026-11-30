@@ -32,6 +32,8 @@ peso etc.) e escreve os comandos (potência, exaustor, tambor, portas).
 | `docs/REGISTER_MAP.md` | Mapa de registradores — o "contrato" entre Arduino e Artisan |
 | `mbtest.py` | Script de teste em Python (pymodbus), sem precisar do Artisan |
 | `diagnostics/` | Sketches mínimos usados para diagnosticar a comunicação serial/Modbus |
+| `testes_sensor_peso/` | Ensaios de longa duração da célula de carga: dados (`csvs/`, colunas `time_seconds,raw,weight`) e gráficos (`graphs/`) |
+| `artisanTelaConfigurada.jpeg` | Captura da tela do Artisan com o perfil do torrador |
 
 Os dois firmwares têm **o mesmo mapa de registradores, pinos e parâmetros**
 (ID 1, 9600 8N1). A configuração do Artisan é idêntica para qualquer um deles;
