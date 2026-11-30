@@ -12,7 +12,7 @@ import sys, time
 from pymodbus.client import ModbusSerialClient
 
 PORT = "/dev/ttyUSB0"
-BAUD = 19200
+BAUD = 9600
 SLAVE = 1
 
 # (nome, escala) -> valor mostrado = registrador / escala

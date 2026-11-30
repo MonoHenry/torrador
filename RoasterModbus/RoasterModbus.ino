@@ -62,10 +62,10 @@ const int PIN_HEAT_ENABLE = 13;  // rele mestre aquecimento
 const int DRUM_RPM_MIN = 0;
 const int DRUM_RPM_MAX = 60;
 
-float calibration_factor = 199.0f;  // calibre com sketch_jun20a
+float calibration_factor = 199.0f;  // calibracao: ver README
 
 // ---------------------------------------------------------------------------
-//  Mapa de registradores (ver REGISTER_MAP.md)
+//  Mapa de registradores (ver docs/REGISTER_MAP.md)
 // ---------------------------------------------------------------------------
 enum {  // INPUT REGISTERS (0x04) -- sensores
   IR_BT = 0, IR_ET, IR_INLET, IR_EXHAUST, IR_AMBIENT,

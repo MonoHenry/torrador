@@ -1,6 +1,7 @@
 # Mapa de registradores Modbus — Torrador
 
-Escravo Modbus RTU. **Slave ID = 1**, **19200 8N1** (ajustável no topo do `.ino`).
+Vale para os dois firmwares (`RoasterModbusLib` e `RoasterModbus`). Escravo Modbus RTU,
+**Slave ID = 1**, **9600 8N1** (constantes `SLAVE_ID` e `BAUD` no topo do `.ino`).
 
 Convenção de endereço: os números abaixo são **offsets de dados** (o registrador
 "0" do firmware). No Artisan os endereços de Input/Holding Register normalmente são
