@@ -51,9 +51,6 @@ digitados **iguais** a estes offsets (base 0). Se o seu Artisan usar base 1, som
 
 ## Notas de projeto
 
-- **Cor do grão (RGB):** o Artisan não plota "cor" nativamente como curva. As três
-  componentes ficam expostas como canais extra; use um sensor tipo TCS34725. Se não
-  precisar da cor durante a torra, pode ignorar esses registradores.
 - **Drum speed:** por padrão muitos torradores só têm on/off. Aqui o RPM alvo
   (HR0) vira PWM no motor (`PIN_DRUM`), e o `CO_DRUM_ENABLE` liga/desliga o driver.
   Para leitura real de RPM adicione um sensor hall/encoder por interrupção.
